@@ -11,9 +11,16 @@ I develop open tools, datasets and models for reasoning, evaluation and reusable
 
 [Reasoning Core](https://github.com/sileod/reasoning-core) generates verifiable textual tasks for language-model pre-training, post-training, evaluation and reinforcement learning. It covers formal logic, mathematics, planning, algorithms, syntax and related symbolic domains, with task-native scorers and more than 10 billion tokens of pre-generated data.
 
-- [Paper](https://arxiv.org/abs/2603.02208)
+- [Paper](https://arxiv.org/abs/2608.05148) (EACL 2027)
 - [Software](https://github.com/sileod/reasoning-core)
 - [Dataset collection](https://huggingface.co/collections/reasoning-core/datasets)
+
+## semforge
+
+[semforge](https://github.com/sileod/semforge) generates and audits logical reasoning data with certified proof structure. It produces problems whose every proof makes exactly the requested inference steps, in 15 logics, with English text and certificates verified by an independent checker. It can also audit existing datasets to measure how many claimed reasoning steps are actually needed.
+
+- [Paper](https://arxiv.org/abs/2611.33303)
+- [Software](https://github.com/sileod/semforge)
 
 ## NLI and zero-shot encoder models
 
@@ -31,7 +38,7 @@ I develop open tools, datasets and models for reasoning, evaluation and reusable
 
 ## tasksource
 
-[tasksource](https://github.com/sileod/tasksource) provides hundreds of curated and standardized NLP datasets with reusable preprocessing functions. It supports large-scale evaluation, multi-task learning, instruction-data construction and NLI model training.
+[tasksource](https://github.com/sileod/tasksource) provides hundreds of curated and standardized NLP datasets with reusable preprocessing functions. It supports large-scale evaluation, multi-task learning, instruction-data construction and NLI model training. It also provides training data for decision models, which output a probability distribution over a fixed set of answers instead of text. Many such models use it, notably [Perplexity Decider](https://www.perplexity.ai/hub/blog/perplexity-decider).
 
 - [Paper](https://aclanthology.org/2024.lrec-main.1361/)
 - [Software](https://github.com/sileod/tasksource)

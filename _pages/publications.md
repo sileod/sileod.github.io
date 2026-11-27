@@ -7,12 +7,24 @@ author_profile: true
 
 You can also find my articles on [Google Scholar](https://scholar.google.com/citations?user=SIJPeoYAAAAJ&hl=en) and [DBLP](https://dblp.org/pid/209/2524.html).
 
-## Preprints and current work
+## Preprints
 
-- **[Reasoning Core: A Scalable Procedural Data Generation Suite for Symbolic Pre-training and Post-Training](https://arxiv.org/abs/2603.02208)**  
-  Valentin Lacombe, Valentin Quesnel, **Damien Sileo**  
+- **[Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data](https://arxiv.org/abs/2611.33303)**  
+  Baptiste Juran, Dimitri Kachler, **Damien Sileo**  
   *arXiv preprint*, 2026  
-  [Software](https://github.com/sileod/reasoning-core)
+  [Software and data](https://github.com/sileod/semforge)
+
+## 2027
+
+- **[Reasoning Core: Designing Broad Procedural Data for Completion-Supervised Reasoning Training](https://arxiv.org/abs/2608.05148)**  
+  **Damien Sileo**, Valentin Lacombe, Dimitri Kachler  
+  *EACL 2027, Main Conference*  
+  [Software](https://github.com/sileod/reasoning-core) · [Data](https://huggingface.co/collections/reasoning-core/datasets) · Earlier versions: [RL environment](https://arxiv.org/abs/2509.18083), [data generation suite](https://arxiv.org/abs/2603.02208)
+
+- **[Same Formulas, Different Semantics: Do Language Models Follow Modal Logic Specifications?](https://arxiv.org/abs/2608.05097)**  
+  Rémi Andrieu, **Damien Sileo**  
+  *EACL 2027, Main Conference*  
+  [Software](https://github.com/sileod/modal-semantics-reasoning) · [Data](https://huggingface.co/datasets/sileod/modal-semantics-reasoning)
 
 ## 2026
 
@@ -24,8 +36,16 @@ You can also find my articles on [Google Scholar](https://scholar.google.com/cit
   **Damien Sileo**  
   *EACL 2026, Short Papers*
 
-- **Adaptive Text Anonymization: Learning Privacy-Utility Trade-offs via Prompt Optimization**  
-  **Damien Sileo** et al.  
+- **[Influcoder: Distilling Decoders' Gradient Influence Rankings into an Encoder for Data Attribution](https://arxiv.org/abs/2606.13668)**  
+  Dimitri Kachler, **Damien Sileo**, Pascal Denis  
+  *AACL-IJCNLP 2026, Main Conference*
+
+- **[MortalMATH: Evaluating the Conflict Between Reasoning Objectives and Emergency Contexts](https://arxiv.org/abs/2601.18790)**  
+  Etienne Lanzeray, Stéphane Meilliez, Malo Ruelle, **Damien Sileo**  
+  *AACL-IJCNLP 2026, Main Conference*
+
+- **[Adaptive Text Anonymization: Learning Privacy-Utility Trade-offs via Prompt Optimization](https://arxiv.org/abs/2602.20743)**  
+  Gabriel Loiseau, **Damien Sileo**, Damien Riquet, Maxime Meyer, Marc Tommasi  
   *Findings of ACL 2026*
 
 ## 2025
@@ -38,13 +58,9 @@ You can also find my articles on [Google Scholar](https://scholar.google.com/cit
   **Damien Sileo**  
   *Findings of IJCNLP-AACL 2025*
 
-- **Tau-Eval: A Unified Evaluation Framework for Useful and Private Text Anonymization**  
-  **Damien Sileo** et al.  
+- **[Tau-Eval: A Unified Evaluation Framework for Useful and Private Text Anonymization](https://arxiv.org/abs/2506.05979)**  
+  Gabriel Loiseau, **Damien Sileo**, Damien Riquet, Maxime Meyer, Marc Tommasi  
   *EMNLP 2025, System Demonstrations*
-
-- **TAROT: Task-Oriented Authorship Obfuscation Using Policy Optimization Methods**  
-  **Damien Sileo** et al.  
-  *PrivacyNLP 2025*
 
 ## 2024
 
@@ -66,14 +82,6 @@ You can also find my articles on [Google Scholar](https://scholar.google.com/cit
   Shayne Longpre, Robert Mahari, et al., including **Damien Sileo**  
   *NeurIPS 2024, Datasets and Benchmarks Track*
 
-- **Generating Multiple-choice Questions for Medical Question Answering with Distractors and Cue-masking**  
-  **Damien Sileo** et al.  
-  2024
-
-- **DISRPT: A Multilingual, Multi-domain, Cross-framework Benchmark for Discourse Processing**  
-  Multiple authors, including **Damien Sileo**  
-  2024
-
 ## 2023
 
 - **[MindGames: Targeting Theory of Mind in Large Language Models with Dynamic Epistemic Modal Logic](https://arxiv.org/abs/2305.03353)**  
@@ -84,10 +92,6 @@ You can also find my articles on [Google Scholar](https://scholar.google.com/cit
 - **[Probing Neural Language Models for Understanding of Words of Estimative Probability](https://aclanthology.org/2023.starsem-1.41/)**  
   **Damien Sileo**, Marie-Francine Moens  
   *SEM 2023*
-
-- **[NL-Augmenter: A Framework for Task-Sensitive Natural Language Augmentation](https://arxiv.org/abs/2112.02721)**, section B.33  
-  Kaustubh Dhole, **Damien Sileo**  
-  *Northern European Journal of Language Technology*, 2023
 
 - **[Beyond the Imitation Game: Quantifying and Extrapolating the Capabilities of Language Models](https://arxiv.org/abs/2206.04615)**  
   Sohl-Dickstein et al., including **Damien Sileo**  

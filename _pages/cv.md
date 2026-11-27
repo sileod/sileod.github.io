@@ -32,6 +32,13 @@ Experience
 * 2015: Data Scientist, Short Edition
   * Text recommendation and text classification
 
+PhD supervision
+======
+
+* Baptiste Juran: certified logical reasoning data for language models (PEPR IA Tactics, Evalia project)
+* Dimitri Kachler: data attribution and procedural reasoning data, co-supervised with Pascal Denis
+* Gabriel Loiseau: privacy-preserving NLP and text anonymization, co-supervised with Marc Tommasi
+
 Teaching
 ======
 
